@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TechTrack | IT Equipment Management</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>TechTrack</h1>
+      <p>IT Equipment Management System</p>
+    </header>
+
+    <main>
+      <section class="dashboard">
+        <div class="card">
+          <h3>Total Devices</h3>
+          <p id="totalAssets">0</p>
+        </div>
+
+        <div class="card">
+          <h3>In Use</h3>
+          <p id="inUse">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Available</h3>
+          <p id="available">0</p>
+        </div>
+
+        <div class="card">
+          <h3>Under Maintenance</h3>
+          <p id="maintenance">0</p>
+        </div>
+      </section>
+
+      <section class="form-section">
+        <h2>Add New Equipment</h2>
+
+        <form id="assetForm">
+          <input
+            type="text"
+            id="deviceName"
+            placeholder="Device Name"
+            required
+          />
+
+          <select id="deviceType" required>
+            <option value="">Select Device Type</option>
+            <option>Desktop Computer</option>
+            <option>Laptop</option>
+            <option>Monitor</option>
+            <option>Printer</option>
+            <option>Server</option>
+            <option>Network Equipment</option>
+            <option>Other</option>
+          </select>
+
+          <input
+            type="text"
+            id="serialNumber"
+            placeholder="Serial Number"
+            required
+          />
+
+          <input type="text" id="assignedTo" placeholder="Assigned To" />
+
+          <select id="deviceStatus">
+            <option>Available</option>
+            <option>In Use</option>
+            <option>Under Maintenance</option>
+          </select>
+
+          <button type="submit">Add Equipment</button>
+        </form>
+      </section>
+
+      <section class="inventory">
+        <h2>Equipment Inventory</h2>
+
+        <input type="text" id="search" placeholder="Search equipment..." />
+
+        <div class="table-wrapper">
+          <table>
+            <thead>
+              <tr>
+                <th>Device</th>
+                <th>Type</th>
+                <th>Serial Number</th>
+                <th>Assigned To</th>
+                <th>Status</th>
+                <th>Actions</th>
+              </tr>
+            </thead>
+
+            <tbody id="assetList"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
