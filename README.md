@@ -15,6 +15,7 @@ Features
 
 - Add new equipment to inventory
 - Keeps track of information about the device
+- Search the Inventory to find specific device
 - Update and delete inventory entries
 - Allows maintenance flagging to alert IT that a device needs repair
 - Saves inventory to the browser's localStorage
