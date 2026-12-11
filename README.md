@@ -8,7 +8,7 @@ The Project uses HTML, CSS, AND JavaScript.
 
 The Problem
 
-The problem I aim to fix is Device management across multiple companies. Since Allcare IT also does IT support for other companies, having an application that keeps track
+The problem I aim to fix is Device management across multiple companies. Since the company I chose also does IT support for other companies, having an application that keeps track
 of incoming devices and the status of the equipment streamlines the process. It also lets them see device status on the go and lets users change the status to alert IT when maintenance is required on a specific device.
 
 Features
